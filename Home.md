@@ -1,1 +1,1 @@
-Welcome to the type-theme wiki!
+Documentation for Type Theme is available at [https://rohanchandra.github.io/project/type/](https://rohanchandra.github.io/project/type/)
